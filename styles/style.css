@@ -1,0 +1,150 @@
+/* ------------------------- */
+/* ESTILO GLOBAL */
+/* ------------------------- */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    background: #eef0f3;
+    color: #222;
+    line-height: 1.6;
+}
+
+/* ------------------------- */
+/* CABEÇALHO */
+/* ------------------------- */
+
+header {
+    width: 100%;
+    padding: 20px 50px;
+    background: #ffffffd9;
+    backdrop-filter: blur(12px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.06);
+    z-index: 10;
+}
+
+.logo {
+    font-size: 2rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+nav a {
+    margin-left: 26px;
+    text-decoration: none;
+    color: #444;
+    font-size: 1.1rem;
+    position: relative;
+    transition: 0.3s;
+}
+
+nav a::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    left: 0;
+    bottom: -4px;
+    background: #222;
+    transition: width 0.3s ease;
+}
+
+nav a:hover {
+    color: #000;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+/* ------------------------- */
+/* CONTEÚDO */
+/* ------------------------- */
+
+main {
+    padding: 60px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 45px;
+}
+
+.texto {
+    width: 68%;
+    background: #ffffff;
+    padding: 40px 50px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    margin-bottom: 100px;
+}
+
+.texto:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 40px rgba(0,0,0,0.08);
+}
+
+.texto h2 {
+    font-size: 2.3rem;
+    margin-bottom: 18px;
+    color: #222;
+}
+
+.texto p {
+    font-size: 1.25rem;
+    line-height: 1.85rem;
+    color: #333;
+}
+
+/* ------------------------- */
+/* ANIMAÇÃO SUAVE */
+/* ------------------------- */
+
+.fade-in {
+    opacity: 0;
+    animation: fadeIn 0.9s ease forwards;
+}
+
+.cima {
+    width: 100%;
+    height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content:center;
+    background: url('https://itshow.com.br/wp-content/uploads/2024/11/portalitshow_Create_a_high-tech_data_center_aspect_ratio._Sho_df59d00e-7952-4c5c-ab0a-8eb6bcfddd5b_0.png');
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 2rem;
+
+}
+
+.opaco {
+    display: flex;
+    align-items: center;
+    justify-content:center;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4);
+}
+
+
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
